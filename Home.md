@@ -1,3 +1,3 @@
 Lock:
 
-Unit.equip(weapon) - Започнат
+Unit.attack() - Започнато
