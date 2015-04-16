@@ -1,4 +1,5 @@
 Lock:
 
-class Dungeon - Започнато
+class Dungeon - Започнато 
+
 class Hero - Започнато
