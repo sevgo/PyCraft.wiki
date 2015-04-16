@@ -1,3 +1,3 @@
 Lock:
 
-Unit.attack() - Започнато
+Unit.take_damage(damage_points) - Започнато
