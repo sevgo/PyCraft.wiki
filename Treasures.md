@@ -11,3 +11,6 @@ could be changed this way:
                     {'spell':['fireball', 'meteorshower', etc...]} ] 
 
 What do you thunk about it [nikpet](https://github.com/nikpet)?
+
+P.S.: We can even create some kinds of healt and mana potions as dictionary again. 
+'mana': [10, 20, 30];  'health':[10, 30, 45, 50] 
