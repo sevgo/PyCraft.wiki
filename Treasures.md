@@ -8,4 +8,6 @@ could be changed this way:
 
     self.treasure = ['mana', 'health', 
                     {'weapon':['sword', 'pike', 'axe', etc...]},
-                    {'spell':['fireball', 'meteorshower', etc...]} ]
+                    {'spell':['fireball', 'meteorshower', etc...]} ] 
+
+What do you thunk about it [nikpet](https://github.com/nikpet)?
