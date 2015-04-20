@@ -7,7 +7,5 @@ as values: For example:
 could be changed this way: 
 
     self.treasure = ['mana', 'health', 
-
                     {'weapon':['sword', 'pike', 'axe', etc...]},
-
                     {'spell':['fireball', 'meteorshower', etc...]} ]
